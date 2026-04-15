@@ -126,7 +126,7 @@ app.get('/api/movies', (req, res) => {
   ]);
 });
 
-const PORT = 5000;
+const PORT = process.env.PORT || 5000;
 
 // Custom error handling middleware
 app.use((err, req, res, next) => {
